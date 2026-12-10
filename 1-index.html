@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VALANTINO — فالانتينو | منتجع وسبا</title>
+<meta name="description" content="فالانتينو: منتجع وسبا على البحر. أجنحة بإطلالة على البحر، مسبح بركاني، جيم 24 ساعة، ومطعم صقلي. احجز إقامتك عبر واتساب.">
+<meta name="theme-color" content="#efe9da">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://maroteramega.github.io/valantino/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23241f19'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='38' fill='%23efc98f' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:site_name" content="VALANTINO">
+<meta property="og:title" content="VALANTINO — فالانتينو | منتجع وسبا">
+<meta property="og:description" content="أجنحة بإطلالة على البحر، مسبح بركاني، جيم 24 ساعة، ومطعم صقلي.">
+<meta property="og:url" content="https://maroteramega.github.io/valantino/">
+<meta property="og:image" content="https://maroteramega.github.io/valantino/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="hero-900.webp" as="image" imagesrcset="hero-900.webp 900w, hero-1920.webp 1920w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" href="amiri-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="playfair-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Playfair;src:url(playfair-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Jost;src:url(jost-400.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Cormi;src:url(corm-italic.woff2) format('woff2');font-style:italic;font-display:swap}
+@font-face{font-family:Amiri;src:url(amiri-400.woff2) format('woff2');font-weight:400;font-display:swap}
+:root{
+--cream:#efe9da;--cream2:#e5ddc9;--paper:#f6f2e8;--ink:#241f19;--ink2:#5d5449;
+--tan:#efc98f;--tan2:#dfb073;--aqua:#e8f4f4;--line:rgba(36,31,25,.16);--line2:rgba(255,255,255,.3);
+--serif:Playfair,Georgia,'Times New Roman',serif;--sans:Jost,'Helvetica Neue',Arial,sans-serif;
+--script:Cormi,Georgia,serif;--ar:Amiri,'Noto Naskh Arabic','Geeza Pro',serif;
+--ease:cubic-bezier(.16,.84,.24,1);--navh:64px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:var(--navh)}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--ar);font-size:18px;line-height:1.95;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+h1,h2,h3,h4{margin:0;font-weight:400;line-height:1.2}
+p{margin:0}
+.caps{font-family:var(--sans);text-transform:uppercase;letter-spacing:.26em;font-size:11px}
+.rule{width:44px;height:1px;background:currentColor;opacity:.45}
+.wrap{max-width:1300px;margin:auto;padding:0 clamp(20px,4vw,56px)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}*{animation-duration:.001s!important}}
+/* ---------- top bar ---------- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:70;height:var(--navh);display:flex;align-items:center;
+background:linear-gradient(180deg,rgba(233,246,246,.96),rgba(233,246,246,.86));backdrop-filter:blur(12px) saturate(1.1);-webkit-backdrop-filter:blur(12px) saturate(1.1);
+border-bottom:1px solid rgba(36,31,25,.1);transition:transform .5s var(--ease),background .4s}
+.nav-in{width:100%;display:flex;align-items:center;gap:clamp(14px,3vw,40px);padding:0 clamp(14px,3vw,34px);direction:ltr}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand svg{width:22px;height:22px;flex:none;opacity:.9}
+.brand b{font-family:var(--serif);font-weight:400;font-size:15.5px;letter-spacing:.3em;text-transform:uppercase;white-space:nowrap}
+.menu{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px);margin-inline-start:auto}
+.menu a{font-family:var(--sans);text-transform:uppercase;letter-spacing:.22em;font-size:10.5px;position:relative;padding:6px 0;opacity:.85;transition:opacity .3s}
+.menu a::after{content:'';position:absolute;bottom:2px;right:0;height:1px;width:0;background:currentColor;transition:width .45s var(--ease)}
+.menu a:hover{opacity:1}.menu a:hover::after{width:100%}
+.book{flex:none;background:var(--tan);color:#241f19;font-family:var(--sans);text-transform:uppercase;letter-spacing:.18em;font-size:10.5px;padding:11px 20px;border-radius:2px;transition:background .3s,transform .3s}
+.book:hover{background:var(--tan2)}
+.burger{display:none;width:42px;height:42px;position:relative;margin-inline-start:auto;flex:none}
+.burger i{position:absolute;left:9px;width:22px;height:1px;background:var(--ink);transition:transform .4s var(--ease),opacity .3s}
+.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:25px}
+/* ---------- hero ---------- */
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;background:#1b1712;color:#f7f1e4}
+.hero-img{position:absolute;inset:0;width:100%;height:114%;object-fit:cover;will-change:transform}
+.hero::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(20,16,12,.45) 0%,rgba(20,16,12,.08) 30%,rgba(20,16,12,.28) 62%,rgba(20,16,12,.78) 100%)}
+.hero-in{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 22px 40px}
+.hero .eyebrow{font-family:var(--sans);text-transform:uppercase;letter-spacing:.42em;font-size:10.5px;color:#f0e6d3;opacity:0;animation:up 1.2s var(--ease) .3s forwards}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(46px,9.2vw,138px);letter-spacing:.16em;line-height:1;text-transform:uppercase;margin:22px 0 0;padding-inline-start:.16em;text-shadow:0 2px 40px rgba(0,0,0,.35);opacity:0;animation:up 1.5s var(--ease) .45s forwards}
+.hero .est{font-family:var(--sans);text-transform:uppercase;letter-spacing:.4em;font-size:10.5px;margin-top:26px;color:#eadfc9;opacity:0;animation:up 1.4s var(--ease) .7s forwards}
+.hero .script{font-family:var(--script);font-style:italic;font-size:clamp(20px,2.5vw,31px);color:#f4ecdd;margin-top:18px;opacity:0;animation:up 1.4s var(--ease) .9s forwards}
+.hero .hrule{width:1px;height:56px;background:linear-gradient(to bottom,rgba(244,236,221,0),rgba(244,236,221,.85));margin-top:34px;opacity:0;animation:up 1.4s var(--ease) 1.05s forwards}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+/* ---------- title card ---------- */
+.tcard{background:var(--cream);text-align:center;padding:clamp(64px,11vw,132px) 22px clamp(56px,9vw,104px)}
+.tcard .crest{width:clamp(74px,9vw,104px);height:auto;margin:0 auto 26px;display:block;opacity:.82}
+.tcard h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,5.6vw,76px);letter-spacing:.18em;text-transform:uppercase;padding-inline-start:.18em}
+.tcard .est{font-family:var(--sans);text-transform:uppercase;letter-spacing:.42em;font-size:10px;color:var(--ink2);margin-top:16px}
+.tcard .script{font-family:var(--script);font-style:italic;font-size:clamp(18px,2.1vw,24px);color:var(--ink2);margin-top:22px}
+.tcard p{max-width:56ch;margin:26px auto 0;color:var(--ink2);font-size:17.5px}
+/* ---------- journey rail ---------- */
+.rail{position:fixed;left:0;right:0;bottom:0;z-index:60;height:56px;display:flex;align-items:center;justify-content:center;pointer-events:none;transition:opacity .5s,color .5s;color:#fff}
+.rail.dark{color:#241f19}
+.rail-track{position:relative;display:flex;align-items:center;gap:clamp(16px,3.2vw,52px);padding:0 24px;pointer-events:auto;transition:transform .8s var(--ease);direction:ltr}
+.rail-line{position:absolute;left:0;right:0;top:50%;height:1px;background:currentColor;opacity:.35}
+.rail-item{position:relative;font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:9.5px;opacity:.72;transition:opacity .4s;white-space:nowrap;display:flex;flex-direction:column;align-items:center;gap:7px}
+.rail-item b{font-weight:400;display:block}
+.rail-item s{display:block;width:5px;height:5px;background:currentColor;transform:rotate(45deg);opacity:.85}
+.rail-item.on{opacity:1}
+.rail-item.on s{opacity:1;transform:rotate(45deg) scale(1.5)}
+.rail-badge{position:absolute;top:-34px;left:50%;width:34px;height:34px;margin-left:-17px;border-radius:50%;background:var(--cream);color:#241f19;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(0,0,0,.22);transition:transform .6s var(--ease),opacity .4s;opacity:0;transform:scale(.7)}
+.rail-item.on .rail-badge{opacity:1;transform:scale(1)}
+.rail-badge svg{width:19px;height:19px}
+/* ---------- feature sections ---------- */
+.feat{position:relative;min-height:clamp(560px,96svh,1000px);display:flex;align-items:flex-end;overflow:hidden;background:#191510;color:#f8f3e8;isolation:isolate}
+.feat-media{position:absolute;inset:0;z-index:-1}
+.feat-media img{width:100%;height:118%;object-fit:cover;will-change:transform}
+.feat::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(18,14,10,.42) 0%,rgba(18,14,10,.05) 34%,rgba(18,14,10,.55) 74%,rgba(18,14,10,.86) 100%)}
+.feat-in{width:100%;padding:0 clamp(20px,4vw,56px) clamp(74px,10vh,110px);display:flex;justify-content:space-between;align-items:flex-end;gap:30px;max-width:1300px;margin:0 auto}
+.feat-txt{max-width:640px}
+.feat .num{font-family:var(--sans);text-transform:uppercase;letter-spacing:.34em;font-size:10px;color:#f0e2c9;display:flex;align-items:center;gap:14px;margin-bottom:20px;direction:ltr;justify-content:flex-end}
+.feat .num i{display:block;width:34px;height:1px;background:currentColor;opacity:.6}
+.feat h2{font-family:var(--serif);font-weight:400;font-size:clamp(30px,4.6vw,64px);letter-spacing:.06em;text-transform:uppercase;line-height:1.05}
+.feat h2 em{font-family:var(--script);font-style:italic;text-transform:none;letter-spacing:.01em;font-size:.62em;display:block;color:#efe0c6;margin-top:10px}
+.feat p{font-family:var(--ar);margin-top:20px;font-size:17.5px;line-height:2;color:#efe7d8;max-width:46ch}
+.feat-side{align-self:flex-end;display:flex;flex-direction:column;gap:10px;align-items:flex-start;font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:10px;color:#e8dcc6;padding-bottom:6px;white-space:nowrap}
+.feat-side span{display:flex;align-items:center;gap:10px}
+.feat-side i{display:block;width:16px;height:1px;background:currentColor;opacity:.6}
+.feat.flip .feat-in{flex-direction:row-reverse}
+/* ---------- rooms ---------- */
+.rooms{background:var(--cream);padding:clamp(64px,9vw,124px) 0 clamp(70px,9vw,120px)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-bottom:clamp(30px,4vw,52px)}
+.sec-head .l{max-width:660px}
+.sec-head .num{font-family:var(--sans);text-transform:uppercase;letter-spacing:.34em;font-size:10px;color:var(--ink2);display:flex;align-items:center;gap:14px;margin-bottom:18px;direction:ltr;justify-content:flex-end}
+.sec-head .num i{width:34px;height:1px;background:currentColor;opacity:.5;display:block}
+.sec-head h2{font-family:var(--serif);font-size:clamp(28px,4.4vw,58px);letter-spacing:.07em;text-transform:uppercase;line-height:1.06}
+.sec-head h2 em{font-family:var(--script);font-style:italic;text-transform:none;letter-spacing:0;font-size:.6em;display:block;color:var(--ink2);margin-top:8px}
+.sec-head p{color:var(--ink2);font-size:17px;max-width:44ch}
+.room-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.6vw,24px)}
+.room{position:relative;display:flex;flex-direction:column}
+.room .ph{position:relative;overflow:hidden;aspect-ratio:3/4;background:#ddd5c4}
+.room .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.5s var(--ease),filter .6s}
+.room:hover .ph img{transform:scale(1.07)}
+.room .ph::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(20,16,12,.35),transparent 55%);opacity:0;transition:opacity .5s}
+.room:hover .ph::after{opacity:1}
+.room .tag{position:absolute;top:12px;right:12px;background:rgba(246,242,232,.92);color:var(--ink);font-family:var(--sans);text-transform:uppercase;letter-spacing:.18em;font-size:9px;padding:6px 10px;border-radius:1px}
+.room h3{font-family:var(--serif);font-size:clamp(18px,1.7vw,23px);letter-spacing:.05em;margin-top:16px;text-transform:uppercase}
+.room .ar{font-size:15.5px;color:var(--ink2);margin-top:2px}
+.room .meta{display:flex;gap:14px;flex-wrap:wrap;font-family:var(--sans);text-transform:uppercase;letter-spacing:.14em;font-size:9.5px;color:var(--ink2);margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.room .foot{display:flex;align-items:center;justify-content:space-between;margin-top:12px;gap:10px}
+.room .price{font-family:var(--serif);font-size:19px;letter-spacing:.04em}
+.room .price small{font-family:var(--sans);font-size:9.5px;letter-spacing:.16em;color:var(--ink2);text-transform:uppercase;display:block;margin-top:2px}
+.room .cta{font-family:var(--sans);text-transform:uppercase;letter-spacing:.18em;font-size:10px;border-bottom:1px solid var(--ink);padding-bottom:3px;transition:opacity .3s}
+.room .cta:hover{opacity:.55}
+/* ---------- gallery ---------- */
+.gal{background:#171310;color:#f4eee0;padding:clamp(60px,8vw,110px) 0 clamp(64px,8vw,110px)}
+.gal .sec-head .num{color:#d9c9ab}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.gal-grid figure{margin:0;position:relative;overflow:hidden;background:#241f19;cursor:pointer}
+.num-ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),opacity .5s;opacity:.94}
+.gal-grid figure:hover img{transform:scale(1.06);opacity:1}
+.gal-grid figure::after{content:'';position:absolute;inset:0;border:1px solid rgba(244,238,224,.14);pointer-events:none}
+.g1{grid-column:span 2;aspect-ratio:4/3}.g2{aspect-ratio:1}.g3{aspect-ratio:1}
+.g4{grid-column:span 2;aspect-ratio:4/3}.g5{aspect-ratio:1}.g6{aspect-ratio:1}
+/* ---------- contact ---------- */
+.contact{background:var(--paper);padding:clamp(64px,9vw,120px) 0}
+.contact-in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vw,80px);align-items:start}
+.contact h2{font-family:var(--serif);font-size:clamp(28px,4vw,52px);letter-spacing:.06em;text-transform:uppercase;line-height:1.08}
+.contact h2 em{font-family:var(--script);font-style:italic;text-transform:none;letter-spacing:0;font-size:.62em;display:block;color:var(--ink2);margin-top:8px}
+.contact .lead{color:var(--ink2);margin-top:20px;max-width:40ch;font-size:17.5px}
+.info{margin-top:34px;display:grid;gap:18px}
+.info div{display:grid;grid-template-columns:88px 1fr;gap:14px;padding-bottom:16px;border-bottom:1px solid var(--line);align-items:baseline}
+.info b{font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:9.5px;color:var(--ink2);font-weight:400}
+.info span{font-size:16.5px}
+.form{background:#fff;border:1px solid var(--line);padding:clamp(22px,3vw,38px)}
+.form h3{font-family:var(--serif);text-transform:uppercase;letter-spacing:.14em;font-size:17px;margin-bottom:4px}
+.form .hint{font-size:14px;color:var(--ink2);margin-bottom:22px}
+.fld{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.fld.one{grid-template-columns:1fr}
+label{display:block;font-family:var(--sans);text-transform:uppercase;letter-spacing:.18em;font-size:9px;color:var(--ink2);margin-bottom:7px}
+input,select{width:100%;border:1px solid var(--line);background:#fbf8f2;padding:12px 13px;font-family:var(--ar);font-size:15.5px;color:var(--ink);border-radius:1px;transition:border-color .3s}
+input:focus,select:focus{outline:0;border-color:var(--ink)}
+.wa{width:100%;margin-top:8px;background:var(--ink);color:#f7f2e6;font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:11px;padding:16px;border-radius:1px;display:flex;align-items:center;justify-content:center;gap:10px;transition:background .3s}
+.wa:hover{background:#3a3128}
+.wa svg{width:16px;height:16px;flex:none}
+.form .note{font-size:13px;color:var(--ink2);margin-top:12px;text-align:center}
+/* ---------- footer ---------- */
+footer{background:#171310;color:#cfc4ae;padding:clamp(46px,6vw,72px) 0 96px}
+.f-top{display:flex;justify-content:space-between;align-items:flex-start;gap:26px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid rgba(207,196,174,.18);direction:ltr}
+.f-brand{display:flex;align-items:center;gap:12px}
+.f-brand svg{width:26px;height:26px;opacity:.85}
+.f-brand b{font-family:var(--serif);font-size:17px;letter-spacing:.3em;text-transform:uppercase;color:#f2ebdc}
+.f-brand small{display:block;font-family:var(--sans);font-size:8.5px;letter-spacing:.32em;text-transform:uppercase;color:#9d937f;margin-top:6px}
+.f-links{display:flex;gap:22px;flex-wrap:wrap;font-family:var(--sans);text-transform:uppercase;letter-spacing:.2em;font-size:10px}
+.f-links a{opacity:.8}.f-links a:hover{opacity:1}
+.f-bot{padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:#9d937f}
+.f-bot a{border-bottom:1px solid rgba(157,147,127,.5);padding-bottom:1px}
+.credit{margin-top:18px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;font-size:13px;color:#a89e8a;text-align:center}
+.credit-wa{display:inline-flex;align-items:center;gap:7px;border:1px solid rgba(207,196,174,.25);border-radius:999px;padding:6px 14px;font-family:var(--sans);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:#e6dcc7}
+.credit-wa svg{width:14px;height:14px}
+/* ---------- mobile menu / bar / lightbox ---------- */
+.mmenu{position:fixed;inset:0;z-index:80;background:var(--cream);padding:calc(var(--navh) + 18px) 26px 30px;display:flex;flex-direction:column;transform:translateY(-101%);transition:transform .65s var(--ease);overflow:auto;direction:ltr}
+.mmenu.open{transform:none}
+.mmenu a{font-family:var(--serif);text-transform:uppercase;letter-spacing:.14em;font-size:26px;padding:16px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.mmenu a i{font-family:var(--sans);font-style:normal;font-size:9px;letter-spacing:.2em;color:var(--ink2)}
+.mmenu .m-foot{margin-top:auto;padding-top:26px;display:grid;gap:10px}
+.mmenu .m-foot a{font-family:var(--sans);font-size:10px;letter-spacing:.2em;padding:14px;text-align:center;border:1px solid var(--ink)}
+.mmenu .m-foot a.pri{background:var(--ink);color:var(--cream)}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:65;display:none;gap:8px;padding:9px 10px calc(9px + env(safe-area-inset-bottom));background:rgba(246,242,232,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:13px 10px;font-family:var(--sans);text-transform:uppercase;letter-spacing:.16em;font-size:10.5px;border-radius:2px}
+.mbar a.pri{background:var(--ink);color:var(--cream);flex:1.6}
+.mbar a.sec{border:1px solid var(--ink);color:var(--ink);flex:.85}
+.mbar svg{width:15px;height:15px}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(10,8,6,.96);display:none;align-items:center;justify-content:center;padding:16px}
+.lb.on{display:flex}
+.lb img{max-width:min(1200px,94vw);max-height:84svh;object-fit:contain;box-shadow:0 20px 70px rgba(0,0,0,.6)}
+.lb .cap{position:absolute;bottom:26px;left:0;right:0;text-align:center;color:#d8cdb8;font-family:var(--sans);text-transform:uppercase;letter-spacing:.24em;font-size:9.5px}
+.lb .x{position:absolute;top:16px;left:16px;width:44px;height:44px;color:#f0e8d8;font-size:26px;line-height:1;display:grid;place-items:center}
+.lb .pv,.lb .nx{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;color:#f0e8d8;font-size:30px;display:grid;place-items:center;opacity:.8}
+.lb .pv{right:8px}.lb .nx{left:8px}
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+.room-grid{grid-template-columns:repeat(2,1fr)}
+.gal-grid{grid-template-columns:repeat(4,1fr)}
+.g1{grid-column:span 3}.g2{grid-column:span 1}.g3{grid-column:span 1}.g4{grid-column:span 2}.g5{grid-column:span 2}.g6{grid-column:span 2}
+.contact-in{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+:root{--navh:58px}
+body{font-size:16.5px;line-height:1.85}
+.nav{background:rgba(246,242,232,.97)}
+.menu{display:none}
+.book{display:none}
+.burger{display:block}
+.rail{display:none}
+.mbar{display:flex}
+.hero{height:92svh;min-height:520px}
+.hero h1{font-size:clamp(38px,13vw,66px);letter-spacing:.12em}
+.hero .script{font-size:19px}
+.tcard{padding:52px 20px 46px}
+.tcard p{font-size:15.5px}
+.feat{display:block;min-height:0;background:var(--cream);color:var(--ink);padding-bottom:0}
+.feat-media{position:relative;inset:auto;height:58svh;min-height:320px;z-index:auto}
+.feat-media img{height:100%;transform:none!important}
+.feat::after{display:none}
+.feat-in{display:block;padding:24px 20px 46px}
+.feat-txt{max-width:none}
+.feat .num{color:var(--ink2);margin-bottom:14px}
+.feat h2{font-size:clamp(26px,7.6vw,36px);letter-spacing:.05em}
+.feat h2 em{color:var(--ink2);font-size:.66em}
+.feat p{color:var(--ink2);font-size:15.5px;margin-top:14px;max-width:none}
+.feat-side{display:none}
+.feat.flip .feat-in{flex-direction:column}
+.rooms{padding:44px 0 52px}
+.sec-head{margin-bottom:22px}
+.sec-head h2{font-size:clamp(25px,7vw,34px)}
+.sec-head p{font-size:15.5px}
+.room-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:0 20px 6px;margin:0 -20px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.room-grid::-webkit-scrollbar{display:none}
+.room{flex:0 0 78%;scroll-snap-align:center}
+.room .ph{aspect-ratio:4/5}
+.gal{padding:44px 0 50px}
+.gal-grid{grid-template-columns:repeat(2,1fr);gap:8px}
+.gal-grid figure{grid-column:span 1!important;grid-row:span 1!important;aspect-ratio:1}
+.gal-grid figure:first-child{grid-column:span 2!important;aspect-ratio:4/3}
+.contact{padding:44px 0 56px}
+.contact h2{font-size:clamp(25px,7vw,34px)}
+.form{padding:20px}
+.fld{grid-template-columns:1fr}
+footer{padding:40px 0 92px}
+.f-bot{font-size:12px}
+.lb .pv,.lb .nx{display:none}
+}
+@media (max-width:420px){
+.hero .eyebrow{letter-spacing:.3em;font-size:9.5px}
+.hero h1{letter-spacing:.09em}
+.room{flex:0 0 84%}
+}
+</style>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="VALANTINO">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><circle cx="24" cy="24" r="20.5"/><path d="M24 3.5v4M24 40.5v4M3.5 24h4M40.5 24h4"/><path d="M15.5 17.5 24 34l8.5-16.5"/><path d="M18.5 15.5c0 3.6-1.2 5.8-3.4 7.4M29.5 15.5c0 3.6 1.2 5.8 3.4 7.4"/></svg>
+      <b>Valantino</b>
+    </a>
+    <div class="menu">
+      <a href="#rooms">Rooms</a>
+      <a href="#dining">Dining</a>
+      <a href="#spa">Spa</a>
+      <a href="#pool">Experiences</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="book" href="#contact">Book your stay</a>
+    <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <img class="hero-img" id="heroImg" src="hero-1920.webp" srcset="hero-900.webp 900w, hero-1920.webp 1920w" sizes="100vw" width="1920" height="1280" alt="منتجع فالانتينو وقت الغروب" fetchpriority="high" decoding="async">
+  <div class="hero-in">
+    <div class="eyebrow">Sicilia &middot; Italia</div>
+    <h1>Valantino</h1>
+    <div class="est">Est. 1957 &middot; Sicilia</div>
+    <div class="script">between the volcano &amp; the sea</div>
+    <div class="hrule"></div>
+  </div>
+</header>
+
+<section class="tcard">
+  <svg class="crest rv" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width=".9" aria-hidden="true"><circle cx="24" cy="24" r="22"/><path d="M15 17 24 34l9-17"/><path d="M12.5 28.5c3.6 4.6 7.4 6.9 11.5 6.9s7.9-2.3 11.5-6.9" opacity=".55"/></svg>
+  <h2 class="rv">Valantino</h2>
+  <div class="est rv">Est. 1957 &middot; Sicilia</div>
+  <div class="script rv">between the volcano &amp; the sea</div>
+  <p class="rv">منتجع صغير على منحدر في صقلية، اتبنى سنة 1957 بين البركان والبحر. سبعتاشر غرفة، مسبح على حرف الجبل، مطعم بيطل على الماء، وشاطئ خاص — والهدوء هو الخدمة اللي بنقدمها من غير ما نطلبها.</p>
+</section>
+
+<section class="feat" id="arrival" data-name="Arrival">
+  <div class="feat-media"><img class="px" data-src="lobby.webp" src="lobby.webp" alt="استقبال فالانتينو" loading="lazy" decoding="async" width="1200" height="800"></div>
+  <div class="feat-in">
+    <div class="feat-txt">
+      <div class="num rv"><span>01</span><i></i><span>Arrival</span></div>
+      <h2 class="rv">Arrival<em>الوصول</em></h2>
+      <p class="rv">من أول خطوة في المدخل، الرخام البارد والضوء الهادي بيعملوا حاجة واحدة: بيبطّوا إيقاعك. الاستقبال مفتوح 24 ساعة، ولو وصلت آخر الليل هتلاقي حد مستنيك بحاجة ساقعة.</p>
+    </div>
+    <div class="feat-side rv"><span><i></i>Reception 24h</span><span><i></i>Check-in 14:00</span></div>
+  </div>
+</section>
+<section class="rooms" id="rooms">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="l">
+        <div class="num rv"><span>02</span><i></i><span>Rooms &amp; Suites</span></div>
+        <h2 class="rv">Rooms &amp; Suites<em>الغرف والأجنحة</em></h2>
+      </div>
+      <p class="rv">سبعتاشر غرفة وجناح، كل واحدة ليها إطلالة مختلفة: حديقة الليمون، البحر، أو البركان. مفيش غرفتين زي بعض.</p>
+    </div>
+    <div class="room-grid">
+      <article class="room rv">
+        <div class="ph"><img src="room-deluxe.webp" alt="غرفة كلاسيك بإطلالة على الحديقة" loading="lazy" decoding="async" width="1200" height="800"></div>
+        <h3>Camera Classica</h3>
+        <div class="ar">غرفة كلاسيك</div>
+        <div class="meta"><span>28 m&sup2;</span><span>Garden view</span></div>
+        <div class="foot"><div class="price">&euro;180<small>per night</small></div><a class="cta wa-room" data-room="Camera Classica" href="#contact">Book</a></div>
+      </article>
+      <article class="room rv">
+        <div class="ph"><span class="tag">Most booked</span><img src="room-junior.webp" alt="غرفة ديلوكس بإطلالة على البحر" loading="lazy" decoding="async" width="1200" height="1600"></div>
+        <h3>Camera Deluxe</h3>
+        <div class="ar">غرفة ديلوكس</div>
+        <div class="meta"><span>36 m&sup2;</span><span>Sea view</span></div>
+        <div class="foot"><div class="price">&euro;260<small>per night</small></div><a class="cta wa-room" data-room="Camera Deluxe" href="#contact">Book</a></div>
+      </article>
+      <article class="room rv">
+        <div class="ph"><img src="room-suite.webp" alt="جناح فالانتينو بتراس خاص" loading="lazy" decoding="async" width="1200" height="1600"></div>
+        <h3>Suite Valantino</h3>
+        <div class="ar">جناح فالانتينو</div>
+        <div class="meta"><span>55 m&sup2;</span><span>Private terrace</span></div>
+        <div class="foot"><div class="price">&euro;420<small>per night</small></div><a class="cta wa-room" data-room="Suite Valantino" href="#contact">Book</a></div>
+      </article>
+      <article class="room rv">
+        <div class="ph"><img src="room-villa.webp" alt="فيلا الليمون بحديقة خاصة" loading="lazy" decoding="async" width="1200" height="800"></div>
+        <h3>Villa dei Limoni</h3>
+        <div class="ar">فيلا الليمون</div>
+        <div class="meta"><span>90 m&sup2;</span><span>Garden &amp; pool</span></div>
+        <div class="foot"><div class="price">&euro;680<small>per night</small></div><a class="cta wa-room" data-room="Villa dei Limoni" href="#contact">Book</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="feat" id="dining" data-name="Dining">
+  <div class="feat-media"><img class="px" src="rest-1.webp" alt="مطعم فالانتينو" loading="lazy" decoding="async" width="1200" height="800"></div>
+  <div class="feat-in">
+    <div class="feat-txt">
+      <div class="num rv"><span>03</span><i></i><span>Dining</span></div>
+      <h2 class="rv">Dining<em>المطعم</em></h2>
+      <p class="rv">المطعم بيفتح على التراس اللي بيطل على الماء. مطبخ صقلي بسيط: سمك طازة، ليمون، زيت زيتون، وعجين بيتعمل كل يوم الصبح. الإفطار من 7:30 لـ10:30، والعشاء من 7 لـ11 بالليل.</p>
+    </div>
+    <div class="feat-side rv"><span><i></i>Breakfast 7:30</span><span><i></i>Dinner 19:00</span></div>
+  </div>
+</section>
+
+<section class="feat flip" id="spa" data-name="Spa">
+  <div class="feat-media"><img class="px" src="spa.webp" alt="سبا فالانتينو" loading="lazy" decoding="async" width="1200" height="1200"></div>
+  <div class="feat-in">
+    <div class="feat-txt">
+      <div class="num rv"><span>04</span><i></i><span>Spa</span></div>
+      <h2 class="rv">Spa<em>السبا</em></h2>
+      <p class="rv">حمام تركي على الطريقة القديمة، ساونا، ومساج بالزيوت على إيد متخصصين. جلسة ساعة، أو نص يوم كامل من غير تليفون.</p>
+    </div>
+    <div class="feat-side rv"><span><i></i>Open 9:00 &ndash; 21:00</span></div>
+  </div>
+</section>
+
+<section class="feat" id="pool" data-name="Pool">
+  <div class="feat-media"><img class="px" src="pool-day.webp" alt="المسبح البركاني" loading="lazy" decoding="async" width="1200" height="900"></div>
+  <div class="feat-in">
+    <div class="feat-txt">
+      <div class="num rv"><span>05</span><i></i><span>The Volcano Pool</span></div>
+      <h2 class="rv">The Volcano Pool<em>المسبح البركاني</em></h2>
+      <p class="rv">25 متر من الميه المالحة على حرف الجبل، بيطل على البحر والبركان في نفس اللحظة. مفتوح من 7 الصبح لـ8 بالليل، وفي بار مسبح بيقدّم حاجات ساقعة.</p>
+    </div>
+    <div class="feat-side rv"><span><i></i>25 m</span><span><i></i>Salt water</span></div>
+  </div>
+</section>
+
+<section class="feat flip" id="gym" data-name="Gym">
+  <div class="feat-media"><img class="px" src="gym-1.webp" alt="جيم فالانتينو" loading="lazy" decoding="async" width="1200" height="727"></div>
+  <div class="feat-in">
+    <div class="feat-txt">
+      <div class="num rv"><span>06</span><i></i><span>The Gym</span></div>
+      <h2 class="rv">The Gym<em>الجيم</em></h2>
+      <p class="rv">جيم مفتوح 24 ساعة، كارديو وأوزان حرة ومدرب خاص لو حبيت. النافذة الكبيرة بتخليك تشوف البحر وانت بتمشي على المشاية.</p>
+    </div>
+    <div class="feat-side rv"><span><i></i>Open 24 hours</span><span><i></i>Trainer on request</span></div>
+  </div>
+</section>
+<section class="gal" id="beach" data-name="Beach">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="l">
+        <div class="num rv"><span>07</span><i></i><span>Beach &amp; Sunset</span></div>
+        <h2 class="rv">Beach &amp; Sunset<em>الشاطئ والغروب</em></h2>
+      </div>
+      <p class="rv">شاطئ خاص بمسافة دقيقتين من المبنى، وشمس بتغيب ورا البركان كل يوم في نفس الميعاد تقريبًا.</p>
+    </div>
+    <div class="gal-grid" id="galGrid">
+      <figure class="g1" data-cap="The terrace"><img src="exterior.webp" alt="واجهة فالانتينو وقت الغروب" loading="lazy" decoding="async" width="1200" height="800"></figure>
+      <figure class="g2" data-cap="The pool"><img src="pool-infinity.webp" alt="مسبح يطل على البحر" loading="lazy" decoding="async" width="1200" height="800"></figure>
+      <figure class="g3" data-cap="The garden"><img src="garden.webp" alt="حديقة المنتجع" loading="lazy" decoding="async" width="1200" height="730"></figure>
+      <figure class="g4" data-cap="Golden hour"><img src="pool-sunset.webp" alt="المسبح وقت الغروب" loading="lazy" decoding="async" width="1200" height="800"></figure>
+      <figure class="g5" data-cap="The coast"><img src="coast.webp" alt="الساحل" loading="lazy" decoding="async" width="1200" height="725"></figure>
+      <figure class="g6" data-cap="Sunset"><img src="sunset.webp" alt="الغروب" loading="lazy" decoding="async" width="1200" height="1600"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact" data-name="Contact">
+  <div class="wrap contact-in">
+    <div>
+      <div class="num caps rv" style="color:var(--ink2);display:flex;align-items:center;gap:14px;margin-bottom:18px"><span>08</span><i style="width:34px;height:1px;background:currentColor;opacity:.5;display:block"></i><span>Contact</span></div>
+      <h2 class="rv">Book your stay<em>احجز إقامتك</em></h2>
+      <p class="lead rv">ابعت التواريخ وعدد الضيوف، وهنرد عليك على واتساب بنوع الغرفة المتاح وسعر الليلة بالظبط.</p>
+      <div class="info rv">
+        <div><b>WhatsApp</b><span><a class="num-ltr" href="https://wa.me/201067763081">0106 776 3081</a></span></div>
+        <div><b>Phone</b><span><a class="num-ltr" href="tel:+201067763081">+20 106 776 3081</a></span></div>
+        <div><b>Where</b><span>Valantino &middot; Sicilia, Italia</span></div>
+        <div><b>Map</b><span><a href="https://www.google.com/maps/search/?api=1&amp;query=Sicilia%2C+Italia" target="_blank" rel="noopener">افتح الموقع على الخريطة</a></span></div>
+      </div>
+    </div>
+    <form class="form rv" id="bookForm" novalidate>
+      <h3>Reservation</h3>
+      <div class="hint">الطلب بيوصل على واتساب مباشرة، من غير تسجيل ولا دفع أونلاين.</div>
+      <div class="fld">
+        <div><label for="f-name">الاسم</label><input id="f-name" name="name" type="text" placeholder="اسمك" autocomplete="name"></div>
+        <div><label for="f-phone">الموبايل</label><input id="f-phone" name="phone" type="tel" placeholder="01xxxxxxxxx" autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="fld">
+        <div><label for="f-in">الوصول</label><input id="f-in" name="checkin" type="date"></div>
+        <div><label for="f-out">المغادرة</label><input id="f-out" name="checkout" type="date"></div>
+      </div>
+      <div class="fld">
+        <div><label for="f-guests">عدد الضيوف</label><input id="f-guests" name="guests" type="number" min="1" max="12" value="2" inputmode="numeric"></div>
+        <div><label for="f-room">نوع الغرفة</label><select id="f-room" name="room"><option>Camera Classica</option><option selected>Camera Deluxe</option><option>Suite Valantino</option><option>Villa dei Limoni</option></select></div>
+      </div>
+      <button class="wa" type="submit">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 4a12 12 0 0 0-10.3 18L4 28l6.2-1.6A12 12 0 1 0 16 4zm0 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 16 25.8z"/></svg>
+        Send on WhatsApp
+      </button>
+      <div class="note">أو اتصل مباشرة: <a class="num-ltr" href="tel:+201067763081">0106 776 3081</a></div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><circle cx="24" cy="24" r="20.5"/><path d="M15.5 17.5 24 34l8.5-16.5"/></svg>
+        <div><b>Valantino</b><small>Est. 1957 &middot; Sicilia</small></div>
+      </div>
+      <div class="f-links">
+        <a href="#rooms">Rooms</a><a href="#dining">Dining</a><a href="#spa">Spa</a><a href="#pool">Pool</a><a href="#beach">Gallery</a><a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>&copy; 2026 Valantino &middot; جميع الحقوق محفوظة</span>
+      <span>تصميم وتنفيذ: عمرو محمد عبد الرحيم</span>
+    </div>
+    <div class="credit">
+      <a class="credit-wa" href="https://wa.me/201067763081" target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#25d366" d="M16 4a12 12 0 0 0-10.3 18L4 28l6.2-1.6A12 12 0 1 0 16 4zm0 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 16 25.8z"/></svg>
+        تواصل واتساب
+      </a>
+      <span>&copy; 2026 عمرو محمد عبد الرحيم &mdash; جميع الحقوق محفوظة &middot; <i class="num-ltr" style="font-style:normal">01067763081</i></span>
+    </div>
+  </div>
+</footer>
+
+<div class="rail" id="rail" aria-hidden="true">
+  <div class="rail-track" id="railTrack">
+    <span class="rail-line"></span>
+    <div class="rail-item" data-for="top"><span class="rail-badge"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="20"/><path d="M15.5 17.5 24 34l8.5-16.5"/></svg></span><b>Start</b><s></s></div>
+    <div class="rail-item" data-for="arrival"><span class="rail-badge"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="20"/><path d="M15.5 17.5 24 34l8.5-16.5"/></svg></span><b>Arrival</b><s></s></div>
+    <div class="rail-item" data-for="rooms"><span class="rail-badge"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="20"/><path d="M15.5 17.5 24 34l8.5-16.5"/></svg></span><b>Rooms</b><s></s></div>
+    <div class="rail-item" data-for="dining"><span class="rail-badge"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="20"/><path d="M15.5 17.5 24 34l8.5-16.5"/></svg></span><b>Dining</b><s></s></div>
+    <div class="rail-item" data-for="spa"><span class="rail-badge"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="20"/><path d="M15.5 17.5 24 34l8.5-16.5"/></svg></span><b>Spa</b><s></s></div>
+    <div class="rail-item" data-for="pool"><span class="rail-badge"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="20"/><path d="M15.5 17.5 24 34l8.5-16.5"/></svg></span><b>Pool</b><s></s></div>
+    <div class="rail-item" data-for="gym"><span class="rail-badge"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="20"/><path d="M15.5 17.5 24 34l8.5-16.5"/></svg></span><b>Gym</b><s></s></div>
+    <div class="rail-item" data-for="beach"><span class="rail-badge"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="20"/><path d="M15.5 17.5 24 34l8.5-16.5"/></svg></span><b>Beach</b><s></s></div>
+    <div class="rail-item" data-for="contact"><span class="rail-badge"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="24" cy="24" r="20"/><path d="M15.5 17.5 24 34l8.5-16.5"/></svg></span><b>Contact</b><s></s></div>
+  </div>
+</div>
+
+<div class="mbar">
+  <a class="pri" href="https://wa.me/201067763081" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 4a12 12 0 0 0-10.3 18L4 28l6.2-1.6A12 12 0 1 0 16 4zm0 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 16 25.8z"/></svg>احجز على واتساب</a>
+  <a class="sec" href="tel:+201067763081"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L15 13l5 2v3a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.2 2 2 0 0 1 5 3z"/></svg>اتصال</a>
+</div>
+
+<div class="mmenu" id="mmenu">
+  <a href="#rooms">Rooms <i>02</i></a>
+  <a href="#dining">Dining <i>03</i></a>
+  <a href="#spa">Spa <i>04</i></a>
+  <a href="#pool">Pool <i>05</i></a>
+  <a href="#beach">Gallery <i>07</i></a>
+  <a href="#contact">Contact <i>08</i></a>
+  <div class="m-foot">
+    <a class="pri" href="https://wa.me/201067763081" target="_blank" rel="noopener">Book on WhatsApp</a>
+    <a href="tel:+201067763081">0106 776 3081</a>
+  </div>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Gallery">
+  <button class="x" id="lbX" aria-label="إغلاق">&times;</button>
+  <button class="pv" id="lbPrev" aria-label="السابق">&#8250;</button>
+  <img id="lbImg" src="" alt="">
+  <button class="nx" id="lbNext" aria-label="التالي">&#8249;</button>
+  <div class="cap" id="lbCap"></div>
+</div>
+<style id="prot">body{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-touch-callout:none}input,textarea,select,[contenteditable="true"]{-webkit-user-select:text!important;user-select:text!important}img{-webkit-user-drag:none;user-drag:none}@media print{html{display:none!important}}</style>
+<script id="protjs">(function(){var ok=function(t){return /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName)||t.isContentEditable};document.addEventListener("contextmenu",function(e){if(!ok(e.target))e.preventDefault()},false);document.addEventListener("copy",function(e){if(!ok(e.target))e.preventDefault()},false);document.addEventListener("cut",function(e){if(!ok(e.target))e.preventDefault()},false);document.addEventListener("dragstart",function(e){e.preventDefault()},false);document.addEventListener("keydown",function(e){var k=(e.key||"").toLowerCase(),m=e.ctrlKey||e.metaKey;if(m&&(k==="u"||k==="s"||k==="p")){e.preventDefault()}if(m&&e.shiftKey&&(k==="i"||k==="j"||k==="c")){e.preventDefault()}if(k==="f12"){e.preventDefault()}},false);try{if(window.top!==window.self){window.top.location=window.self.location}}catch(err){}})();</script>
+<script>
+(function(){
+var WA='201067763081';
+/* back-button layers: Back closes the open layer instead of leaving the site */
+var layers=[],ignore=0;
+function openLayer(close){layers.push(close);try{history.pushState({lyr:layers.length},'')}catch(e){}}
+function closeLayer(close){var i=layers.indexOf(close);if(i<0)return;layers.splice(i,1);if(i===layers.length){ignore++;try{history.back()}catch(e){}}}
+window.addEventListener('popstate',function(){if(ignore>0){ignore--;return}var c=layers.pop();if(c)try{c()}catch(e){}});
+window.__lyr={open:openLayer,close:closeLayer};
+
+/* reveal on scroll */
+var rvs=[].slice.call(document.querySelectorAll('.rv'));
+if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting){
+        var el=e.target, sibs=[].slice.call(el.parentNode.children).filter(function(n){return n.classList&&n.classList.contains('rv')});
+        el.style.transitionDelay=(Math.min(sibs.indexOf(el),3)*90)+'ms';
+        el.classList.add('in');io.unobserve(el);
+      }
+    });
+  },{rootMargin:'0px 0px -8% 0px',threshold:.12});
+  rvs.forEach(function(el){io.observe(el)});
+}else{rvs.forEach(function(el){el.classList.add('in')})}
+
+/* subtle parallax */
+var heroImg=document.getElementById('heroImg'),pxs=[].slice.call(document.querySelectorAll('.px')),ticking=false;
+function frame(){
+  var y=window.pageYOffset,vh=window.innerHeight;
+  if(heroImg&&y<vh*1.3){heroImg.style.transform='translate3d(0,'+(y*.18)+'px,0)'}
+  if(window.innerWidth>860){
+    pxs.forEach(function(im){
+      var r=im.parentNode.getBoundingClientRect();
+      if(r.bottom>0&&r.top<vh){
+        var p=(r.top+r.height/2-vh/2)/vh;
+        im.style.transform='translate3d(0,'+(p*-7)+'%,0)';
+      }
+    });
+  }
+  ticking=false;
+}
+window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(frame)}},{passive:true});
+window.addEventListener('resize',function(){if(!ticking){ticking=true;requestAnimationFrame(frame)}});
+frame();
+
+/* journey rail */
+var rail=document.getElementById('rail'),track=document.getElementById('railTrack');
+var items=[].slice.call(document.querySelectorAll('.rail-item'));
+var ids=['top','arrival','rooms','dining','spa','pool','gym','beach','contact'];
+var lightIds={rooms:1,contact:1};
+var lastActive='';
+function setRail(){
+  if(!rail||window.innerWidth<=860)return;
+  var y=window.pageYOffset+window.innerHeight*0.42,act=ids[0];
+  ids.forEach(function(id){var s=document.getElementById(id);if(s&&s.offsetTop<=y)act=id});
+  if(act===lastActive)return;
+  lastActive=act;
+  items.forEach(function(it){it.classList.toggle('on',it.getAttribute('data-for')===act)});
+  rail.classList.toggle('dark',!!lightIds[act]);
+  var on=items.filter(function(it){return it.getAttribute('data-for')===act})[0];
+  if(on){
+    track.style.transform='translateX(0)';
+    var r=on.getBoundingClientRect(),cx=r.left+r.width/2,mid=window.innerWidth/2;
+    track.style.transform='translateX('+(mid-cx)+'px)';
+  }
+}
+window.addEventListener('scroll',setRail,{passive:true});
+window.addEventListener('resize',setRail);
+setRail();
+
+/* mobile menu */
+var burger=document.getElementById('burger'),mmenu=document.getElementById('mmenu'),mOpen=false;
+function closeMenu(){if(!mOpen)return;mOpen=false;mmenu.classList.remove('open');burger.setAttribute('aria-expanded','false');document.body.style.overflow=''}
+burger.addEventListener('click',function(){
+  if(mOpen){closeMenu();window.__lyr.close(closeMenu);return}
+  mOpen=true;mmenu.classList.add('open');burger.setAttribute('aria-expanded','true');document.body.style.overflow='hidden';
+  window.__lyr.open(closeMenu);
+});
+mmenu.addEventListener('click',function(e){if(e.target.closest('a')){closeMenu()}});
+
+/* gallery lightbox */
+var lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');
+var figs=[].slice.call(document.querySelectorAll('#galGrid figure')),cur=0,lbOpen=false;
+function show(i){cur=(i+figs.length)%figs.length;var im=figs[cur].querySelector('img');lbImg.src=im.currentSrc||im.src;lbImg.alt=im.alt;lbCap.textContent=(figs[cur].getAttribute('data-cap')||'')+'  ·  '+(cur+1)+'/'+figs.length}
+function closeLb(){if(!lbOpen)return;lbOpen=false;lb.classList.remove('on');document.body.style.overflow='';lbImg.src=''}
+function openLb(i){show(i);lb.classList.add('on');lbOpen=true;document.body.style.overflow='hidden';window.__lyr.open(closeLb)}
+figs.forEach(function(f,i){f.addEventListener('click',function(){openLb(i)})});
+document.getElementById('lbX').addEventListener('click',function(){closeLb();window.__lyr.close(closeLb)});
+document.getElementById('lbPrev').addEventListener('click',function(){show(cur-1)});
+document.getElementById('lbNext').addEventListener('click',function(){show(cur+1)});
+lb.addEventListener('click',function(e){if(e.target===lb){closeLb();window.__lyr.close(closeLb)}});
+document.addEventListener('keydown',function(e){
+  if(!lbOpen)return;
+  if(e.key==='Escape'){closeLb();window.__lyr.close(closeLb)}
+  if(e.key==='ArrowLeft'){show(cur+1)}
+  if(e.key==='ArrowRight'){show(cur-1)}
+});
+
+/* whatsapp */
+function go(msg){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener')}
+document.querySelectorAll('.wa-room').forEach(function(a){
+  a.addEventListener('click',function(e){
+    e.preventDefault();
+    go('أهلاً فالانتينو، عايز أعرف المتاح في '+a.getAttribute('data-room')+' وتواريخ الحجز والسعر.');
+  });
+});
+var form=document.getElementById('bookForm');
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var g=function(id){var el=document.getElementById(id);return el?el.value.trim():''};
+  var name=g('f-name'),phone=g('f-phone'),ci=g('f-in'),co=g('f-out'),gu=g('f-guests'),room=g('f-room');
+  if(!name||!phone){(!name?document.getElementById('f-name'):document.getElementById('f-phone')).focus();return}
+  var m='طلب حجز — فالانتينو\nالاسم: '+name+'\nالموبايل: '+phone+'\nالوصول: '+(ci||'—')+'\nالمغادرة: '+(co||'—')+'\nعدد الضيوف: '+gu+'\nالغرفة: '+room;
+  go(m);
+});
+})();
+</script>
+</body>
+</html>
